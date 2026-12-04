@@ -28,6 +28,6 @@ The human reported excessive front-tire shaking. Visible steering followed rapid
 
 ## Add after publication
 
-GitHub Pages URL: https://ethanmarcin0.github.io/Formula-1-Stat-Game/
-Repository URL: https://github.com/ethanmarcin0/Formula-1-Stat-Game
+GitHub Pages URL: https://ethanmarcin0.github.io/Formula-1-Strat-Game/
+Repository URL: https://github.com/ethanmarcin0/Formula-1-Strat-Game
 Live-site screenshot(s) and five actual test results: PENDING — add after you publish.

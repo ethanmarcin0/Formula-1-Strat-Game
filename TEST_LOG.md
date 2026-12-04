@@ -2,7 +2,7 @@
 
 Tester: Ethan Marcin · AI 101 Section 1
 Date/time: PENDING
-Live URL: https://ethanmarcin0.github.io/Formula-1-Stat-Game/
+Live URL: https://ethanmarcin0.github.io/Formula-1-Strat-Game/
 Browser/device: PENDING
 
 **All five checks below are pending on GitHub Pages. No live results have been invented.** Historical local tests are listed separately at the bottom.
