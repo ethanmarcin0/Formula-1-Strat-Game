@@ -2,8 +2,8 @@
 
 Ethan Marcin · AI 101 · Section 1
 
-**GitHub Pages live link:** https://ethanmarcin0.github.io/Formula-1-Stat-Game/
-**Repository link:** https://github.com/ethanmarcin0/Formula-1-Stat-Game
+**GitHub Pages live link:** https://ethanmarcin0.github.io/Formula-1-Strat-Game/
+**Repository link:** https://github.com/ethanmarcin0/Formula-1-Strat-Game
 
 The existing development demo is https://pitwall-f1-strategy.dusky-lily-6449.chatgpt.site/ . That is a separate host and does not satisfy the assignment's GitHub Pages requirement.
 
@@ -52,3 +52,7 @@ The wheel-axle update keeps imported wheel camber fixed while the slicks and rim
 ## Submission status
 
 The static upload package was prepared on October 27, 2026 and added to this repository through Git. GitHub Pages publishes the root of main. The two links above are the repository and Pages addresses. All five assignment tests in TEST_LOG.md, an actual live fix/retest where applicable, and final Canvas submission remain to be completed. Existing local/development-host tests do not substitute for those live GitHub Pages checks.
+
+## December 4 update — telemetry and tester fixes
+
+Follow any driver for live throttle/brake bars. These display normalized simulated control usage; they are not measured pedal or pressure sensors. New model-7 races anticipate converging braking traffic earlier and autonomous teams rebuild reserve between 0.8 and 1.4 MJ. Old model saves keep their driving policy. All 120 automated checks passed. See [current evidence and limitations](tester-fixes-validation.json). The repository/Pages link above reflects the renamed Formula-1-Strat-Game repository. Assignment test status is separate and unchanged.

@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-04",
+  "model": "monza-3d-7",
+  "automatedTests": 120,
+  "openingChicane": [
+    {
+      "mode": "realistic",
+      "seed": 2026,
+      "oldContactsBefore35s": 1,
+      "newContactsBefore35s": 0
+    },
+    {
+      "mode": "realistic",
+      "seed": 7,
+      "oldContactsBefore35s": 1,
+      "newContactsBefore35s": 0
+    },
+    {
+      "mode": "realistic",
+      "seed": 77,
+      "oldContactsBefore35s": 1,
+      "newContactsBefore35s": 0
+    },
+    {
+      "mode": "equal",
+      "seed": 2026,
+      "oldContactsBefore35s": 1,
+      "newContactsBefore35s": 0
+    },
+    {
+      "mode": "equal",
+      "seed": 77,
+      "oldContactsBefore35s": 1,
+      "newContactsBefore35s": 0
+    }
+  ],
+  "energyPolicy": {
+    "enterHarvestBelowMJ": 0.8,
+    "leaveHarvestAtMJ": 1.4,
+    "scope": "Autonomous teams in new model-7 races; saved mode supplies hysteresis state"
+  },
+  "telemetry": {
+    "channels": "Existing DynamicsState throttle/brake normalized to 0\u2013100%; estimates, not pedal sensors",
+    "refreshHz": 5,
+    "unavailable": "Pit lane and legacy engine without DynamicsState",
+    "selection": "Follows any selected driver; opponent strategy controls stay private"
+  },
+  "pairedRace": [
+    {
+      "version": "monza-3d-6",
+      "seed": 2026,
+      "complete": true,
+      "seconds": 5147.650000000001,
+      "wallSeconds": 36.504957917,
+      "contacts": 1,
+      "passes": 4,
+      "cars": [
+        {
+          "id": "NOR",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 6.030738888990144,
+          "tire": 0.6072356506351723,
+          "battery": 0.8987379926474125
+        },
+        {
+          "id": "LEC",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.888712646577651,
+          "tire": 0.5507311033757541,
+          "battery": 0.898637918428309
+        },
+        {
+          "id": "VER",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.893350035321001,
+          "tire": 0.5910903900481261,
+          "battery": 0.8989128247725114
+        },
+        {
+          "id": "RUS",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.860603920701968,
+          "tire": 0.5683171443684535,
+          "battery": 0.8986439504890004
+        },
+        {
+          "id": "PIA",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 6.024466248886129,
+          "tire": 0.6175472836797623,
+          "battery": 0.8990638875382923
+        },
+        {
+          "id": "HAM",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.944722789466998,
+          "tire": 0.5888354080343488,
+          "battery": 0.8999254304839757
+        },
+        {
+          "id": "ANT",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.887154988006546,
+          "tire": 0.5804632621014467,
+          "battery": 0.8992827656404727
+        },
+        {
+          "id": "HAD",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.9710794171217625,
+          "tire": 0.6058980073828434,
+          "battery": 0.8992294236568505
+        },
+        {
+          "id": "HUL",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.933941614110951,
+          "tire": 0.5706660282477054,
+          "battery": 0.8994694189641759
+        },
+        {
+          "id": "PER",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.906273804005823,
+          "tire": 0.6052012410313903,
+          "battery": 0.8991478274454942
+        },
+        {
+          "id": "BOR",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.905617528010674,
+          "tire": 0.580848879589676,
+          "battery": 0.8998565707452748
+        },
+        {
+          "id": "BOT",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.917461900462855,
+          "tire": 0.6136815081231454,
+          "battery": 0.8996094625081943
+        }
+      ]
+    },
+    {
+      "version": "monza-3d-7",
+      "seed": 2026,
+      "complete": true,
+      "seconds": 5153.450000000001,
+      "wallSeconds": 38.040759167000004,
+      "contacts": 0,
+      "passes": 2,
+      "cars": [
+        {
+          "id": "NOR",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 6.030579549193322,
+          "tire": 0.6072348330276787,
+          "battery": 0.8997548313358132
+        },
+        {
+          "id": "LEC",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.970227233010285,
+          "tire": 0.5508819806869572,
+          "battery": 0.8986275475100184
+        },
+        {
+          "id": "VER",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.993223799282233,
+          "tire": 0.5993217139811243,
+          "battery": 0.8999962977729754
+        },
+        {
+          "id": "RUS",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.931133718546453,
+          "tire": 0.572508504195456,
+          "battery": 0.8997810640273345
+        },
+        {
+          "id": "PIA",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 6.024438204387979,
+          "tire": 0.6175469224630337,
+          "battery": 0.8993185571710958
+        },
+        {
+          "id": "HAM",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.930964285554473,
+          "tire": 0.5889318645279582,
+          "battery": 0.8990504190076295
+        },
+        {
+          "id": "ANT",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.961360369138193,
+          "tire": 0.580839506559528,
+          "battery": 0.8995277250120419
+        },
+        {
+          "id": "HAD",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.962463289620747,
+          "tire": 0.6058960961123783,
+          "battery": 0.8999678212116564
+        },
+        {
+          "id": "HUL",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.954603816420665,
+          "tire": 0.570662526804497,
+          "battery": 0.8991285609810732
+        },
+        {
+          "id": "PER",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.923730500540093,
+          "tire": 0.6052012397429439,
+          "battery": 0.8996844426436077
+        },
+        {
+          "id": "BOR",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.874725882832977,
+          "tire": 0.5808299377343055,
+          "battery": 0.8993936998556458
+        },
+        {
+          "id": "BOT",
+          "status": "finished",
+          "laps": 53,
+          "fuel": 5.9234038043586,
+          "tire": 0.6136846770750424,
+          "battery": 0.89949107757062
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "One full-distance seed is consistency evidence, not calibration.",
+    "Later contacts still occurred in seed 77 probes; the opening-chicane regression is fixed, not all possible impacts.",
+    "Natural passing frequency and corner-speed calibration remain future tuning.",
+    "Models 1\u20136 keep their recorded physics; start a new race for model 7."
+  ]
+}
