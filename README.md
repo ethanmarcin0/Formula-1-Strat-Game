@@ -56,3 +56,9 @@ The static upload package was prepared on October 27, 2026 and added to this rep
 ## December 4 update — telemetry and tester fixes
 
 Follow any driver for live throttle/brake bars. These display normalized simulated control usage; they are not measured pedal or pressure sensors. New model-7 races anticipate converging braking traffic earlier and autonomous teams rebuild reserve between 0.8 and 1.4 MJ. Old model saves keep their driving policy. All 120 automated checks passed. See [current evidence and limitations](tester-fixes-validation.json). The repository/Pages link above reflects the renamed Formula-1-Strat-Game repository. Assignment test status is separate and unchanged.
+
+## Model 8 — closing speed and passing
+
+The revised straight-line planner lets power and drag shape closing speed. Cars use the tow longer and commit to a passing side when the move is within reach. Start a new race for model 8. Saved races retain their original physics.
+
+In the tested equal-car chase, Norris closed from 35 m behind and completed a clean pass using Push and Deploy. Default grids still produced no passes after lap one through lap eight in four sampled runs. The original chicane, battery and save compatibility regressions passed within the 122-test suite.
