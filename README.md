@@ -62,3 +62,7 @@ Follow any driver for live throttle/brake bars. These display normalized simulat
 The revised straight-line planner lets power and drag shape closing speed. Cars use the tow longer and commit to a passing side when the move is within reach. Start a new race for model 8. Saved races retain their original physics.
 
 In the tested equal-car chase, Norris closed from 35 m behind and completed a clean pass using Push and Deploy. Default grids still produced no passes after lap one through lap eight in four sampled runs. The original chicane, battery and save compatibility regressions passed within the 122-test suite.
+
+## Experimental VR cockpit
+
+Open the live game in a WebXR-compatible headset browser. Start a race, choose a driver under **Follow**, then select **VR cockpit** and **Enter VR** while facing forward. Try it paused first, then resume at 1×. The controller trigger toggles pause. Use the headset's system controls to exit, or choose **Exit VR** on the game page. Desktop browsers can use **Cockpit**. Headset performance and comfort still need a hardware test.
